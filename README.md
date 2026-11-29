@@ -68,6 +68,8 @@ React/Vite observatory
 
 See [ARCHITECTURE.md](ARCHITECTURE.md), [API.md](API.md), and [NEXUS_EVOLUTION_AUDIT.md](NEXUS_EVOLUTION_AUDIT.md).
 
+For the complete five-level engineering evolution specification, including architecture, data, replay, evaluation, intelligence, security, testing, and research frontier, see [NEXUS_MASTER_BLUEPRINT.md](NEXUS_MASTER_BLUEPRINT.md).
+
 ## Quick start
 
 ### Backend
