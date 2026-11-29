@@ -6,6 +6,9 @@ NEXUS is a local-first, open-source intelligence infrastructure project for obse
 
 > NEXUS is a developing open-source MVP, not a production-ready managed service. Authentication, migrations, provider integrations, workflow execution, cost pricing, and plugin isolation are explicitly tracked in the project roadmap.
 
+The source is maintained publicly at
+[github.com/ksunil111/nexus-ai-infrastructure](https://github.com/ksunil111/nexus-ai-infrastructure).
+
 ## Why NEXUS
 
 AI applications distribute behavior across models, tools, APIs, agents, databases, and external services. A developer should not have to reconstruct an execution from unrelated logs.
